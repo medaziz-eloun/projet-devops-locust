@@ -11,7 +11,8 @@ Application testée : l'API FastAPI des TP (`app/main.py`), lancée avec uvicorn
 | `locust/scenarios/` | formes de charge : `charge.py`, `stress.py`, `pic.py` |
 | `resultats/` | rapports HTML, fichiers CSV et sorties console de chaque test (machine Linux, 2 vCPU) |
 | `resultats_pc/` | mêmes tests exécutés sous Windows 11 (i7-13620H, 16 Go) avec `TESTER_SUR_CE_PC.bat` |
-| `.gitlab-ci.yml` | tests pytest puis test de charge court avec seuils |
+| `.github/workflows/ci.yml` | GitHub Actions : tests pytest puis test de charge court avec seuils, à chaque push |
+| `.gitlab-ci.yml` | même pipeline pour GitLab CI |
 | `*.bat` | lancement sous Windows |
 
 ## Lancer sous Windows

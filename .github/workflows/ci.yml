@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    name: Tests unitaires
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances
+        run: pip install -r app/requirements.txt
+      - name: Lancer pytest
+        working-directory: app
+        run: pytest -v
+
+  locust:
+    name: Test de charge Locust
+    needs: tests
+    runs-on: ubuntu-latest
+    env:
+      SEUIL_P95_MS: "500"
+      SEUIL_ECHECS: "0.01"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les dépendances
+        run: pip install -r app/requirements.txt -r locust/requirements.txt
+      - name: Démarrer l'API
+        working-directory: app
+        run: |
+          nohup uvicorn main:app --host 127.0.0.1 --port 8000 > ../uvicorn.log 2>&1 &
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:8000/ && break; sleep 1; done
+      - name: Test de charge (20 utilisateurs, 30 s)
+        working-directory: locust
+        run: locust -f locustfile.py --headless -u 20 -r 5 -t 30s -H http://127.0.0.1:8000 --html ../locust-rapport.html --csv ../locust --only-summary
+      - name: Garder le rapport
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-locust
+          path: |
+            locust-rapport.html
+            locust_stats.csv
+            locust_failures.csv
+            uvicorn.log
