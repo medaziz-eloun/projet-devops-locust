@@ -1,0 +1,30 @@
+image: python:3.12-slim
+
+stages:
+  - test
+  - performance
+
+run-test:
+  stage: test
+  script:
+    - cd app
+    - pip install --quiet -r requirements.txt
+    - pytest -v
+
+locust-charge:
+  stage: performance
+  variables:
+    SEUIL_P95_MS: "500"
+    SEUIL_ECHECS: "0.01"
+  script:
+    - pip install --quiet -r app/requirements.txt -r locust/requirements.txt
+    - cd app && (uvicorn main:app --host 127.0.0.1 --port 8000 &) && cd ..
+    - sleep 5
+    - locust -f locust/locustfile.py --headless -u 20 -r 5 -t 30s -H http://127.0.0.1:8000 --html locust-rapport.html --csv locust --only-summary
+  artifacts:
+    when: always
+    paths:
+      - locust-rapport.html
+      - locust_stats.csv
+      - locust_failures.csv
+    expire_in: 1 week

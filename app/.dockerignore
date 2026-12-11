@@ -1,0 +1,15 @@
+.git
+.gitignore
+.gitlab-ci.yml
+.venv
+venv
+.idea
+__pycache__
+*.pyc
+.pytest_cache
+.coverage
+coverage.xml
+report.xml
+README.md
+Dockerfile
+.dockerignore

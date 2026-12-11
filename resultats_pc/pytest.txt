@@ -1,0 +1,29 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0 -- D:\D-IINFO\DevOps\Projet-Locust\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\D-IINFO\DevOps\Projet-Locust\app
+plugins: anyio-4.16.0, locust-2.48.0, platformdirs-4.14.10, cov-7.1.0
+collecting ... collected 14 items
+
+test_main.py::test_root PASSED                                           [  7%]
+test_main.py::test_addition PASSED                                       [ 14%]
+test_main.py::test_soustraction PASSED                                   [ 21%]
+test_main.py::test_soustraction_resultat_negatif PASSED                  [ 28%]
+test_main.py::test_soustraction_parametre_invalide PASSED                [ 35%]
+test_main.py::test_greeting PASSED                                       [ 42%]
+test_main.py::test_multiply PASSED                                       [ 50%]
+test_main.py::test_divide PASSED                                         [ 57%]
+test_main.py::test_divide_par_zero PASSED                                [ 64%]
+test_main.py::test_update_et_remove PASSED                               [ 71%]
+test_main.py::test_read_root PASSED                                      [ 78%]
+test_main.py::test_secure_avec_cle PASSED                                [ 85%]
+test_main.py::test_secure_mauvaise_cle PASSED                            [ 92%]
+test_main.py::test_secure_sans_cle PASSED                                [100%]
+
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\fastapi\testclient.py:1
+  D:\D-IINFO\DevOps\Projet-Locust\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 14 passed, 1 warning in 0.69s ========================

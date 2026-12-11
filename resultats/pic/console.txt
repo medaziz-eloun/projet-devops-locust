@@ -1,0 +1,50 @@
+[2026-12-11 06:35:58,094] vm/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-11 06:35:58,095] vm/INFO/locust.runners: Shape test starting.
+[2026-12-11 06:35:58,095] vm/INFO/locust.runners: Shape worker starting
+[2026-12-11 06:35:58,096] vm/INFO/locust.runners: Shape test updating to 20 users at 20.00 spawn rate
+[2026-12-11 06:35:58,096] vm/INFO/locust.runners: Ramping to 20 users at a rate of 20.00 per second
+[2026-12-11 06:35:58,097] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 20} (20 total users)
+[2026-12-11 06:36:28,150] vm/INFO/locust.runners: Shape test updating to 400 users at 200.00 spawn rate
+[2026-12-11 06:36:28,150] vm/WARNING/locust.runners: Your selected spawn rate is very high (>100), and this is known to sometimes cause issues. Do you really need to ramp up that fast?
+[2026-12-11 06:36:28,150] vm/INFO/locust.runners: Ramping to 400 users at a rate of 200.00 per second
+[2026-12-11 06:36:29,165] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 400} (400 total users)
+[2026-12-11 06:37:08,227] vm/INFO/locust.runners: Shape test updating to 20 users at 50.00 spawn rate
+[2026-12-11 06:37:08,228] vm/INFO/locust.runners: Ramping to 20 users at a rate of 50.00 per second
+[2026-12-11 06:37:15,245] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 20} (20 total users)
+[2026-12-11 06:37:38,298] vm/INFO/locust.runners: Shape test stopping
+[2026-12-11 06:37:38,310] vm/INFO/locust.main: Shape test completed, shutting down
+Seuils : p95 = 9 ms (max 500), échecs = 0.00% (max 1%)
+Résultat : OK, seuils respectés
+[2026-12-11 06:37:38,355] vm/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /                                                                           1597     0(0.00%) |      7       1     150      2 |   15.94        0.00
+GET      GET /addition                                                                   1643     0(0.00%) |      7       1     150      2 |   16.40        0.00
+GET      GET /greeting                                                                   1117     0(0.00%) |      8       1     152      2 |   11.15        0.00
+GET      GET /secure                                                                      531     0(0.00%) |      4       1     126      2 |    5.30        0.00
+GET      GET /secure (mauvaise clé)                                                       576     0(0.00%) |      6       1     125      2 |    5.75        0.00
+GET      GET /soustraction                                                               1084     0(0.00%) |      9       1     149      2 |   10.82        0.00
+POST     POST /divide                                                                     571     0(0.00%) |      6       1     145      3 |    5.70        0.00
+POST     POST /divide (b=0)                                                               546     0(0.00%) |      7       1     152      2 |    5.45        0.00
+POST     POST /multiply                                                                  1113     0(0.00%) |      7       1     149      2 |   11.11        0.00
+PUT      PUT /update/[id]                                                                 558     0(0.00%) |      7       1     150      3 |    5.57        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      9336     0(0.00%) |      7       1     152      2 |   93.18        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /                                                                                   2      3      3      3      4     10    130    140    150    150    150   1597
+GET      GET /addition                                                                           2      3      3      3      4      7    130    140    150    150    150   1643
+GET      GET /greeting                                                                           2      3      3      4      5     14    130    140    150    150    150   1117
+GET      GET /secure                                                                             2      2      2      2      3      5     86    110    126    126    126    531
+GET      GET /secure (mauvaise clé)                                                              2      2      2      2      3      8    100    120    125    125    125    576
+GET      GET /soustraction                                                                       2      3      3      3      5     75    140    140    149    149    149   1084
+POST     POST /divide                                                                            3      3      3      3      4      8    130    140    145    145    145    571
+POST     POST /divide (b=0)                                                                      2      3      3      3      4      8    130    140    150    150    150    546
+POST     POST /multiply                                                                          2      3      3      3      4      9    120    140    149    149    149   1113
+PUT      PUT /update/[id]                                                                        3      3      3      3      5     10    120    140    150    150    150    558
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              2      3      3      3      4      9    130    140    150    150    150   9336
+
+code de sortie : 0

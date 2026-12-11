@@ -1,0 +1,165 @@
+﻿python.exe : [2026-12-11 07:11:30,372] DESKTOP-5HIT58U/INFO/locust.main: Starting Locust 2.48.0
+Au caractère D:\D-IINFO\DevOps\Projet-Locust\run_pc.ps1:55 : 3
++   & $vpy -m locust -f "scenarios\$s.py" --headless -H http://127.0.0. ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2026-12-11 07:...g Locust 2.48.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[2026-12-11 07:11:30,374] DESKTOP-5HIT58U/INFO/locust.runners: Shape test starting.
+[2026-12-11 07:11:30,374] DESKTOP-5HIT58U/INFO/locust.runners: Shape worker starting
+[2026-12-11 07:11:30,375] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 300 users at 100.00 spawn rate
+[2026-12-11 07:11:30,375] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 300 users at a rate of 100.00 per second
+[2026-12-11 07:11:32,392] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 300} (300 total 
+users)
+[2026-12-11 07:12:00,438] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 600 users at 100.00 spawn rate
+[2026-12-11 07:12:00,438] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 600 users at a rate of 100.00 per second
+[2026-12-11 07:12:02,454] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 600} (600 total 
+users)
+[2026-12-11 07:12:30,551] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 900 users at 100.00 spawn rate
+[2026-12-11 07:12:30,551] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 900 users at a rate of 100.00 per second
+[2026-12-11 07:12:32,580] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 900} (900 total 
+users)
+[2026-12-11 07:13:00,833] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 1200 users at 100.00 spawn rate
+[2026-12-11 07:13:00,836] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 1200 users at a rate of 100.00 per second
+[2026-12-11 07:13:03,202] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 1200} (1200 total 
+users)
+[2026-12-11 07:13:30,721] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 1500 users at 100.00 spawn rate
+[2026-12-11 07:13:30,749] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 1500 users at a rate of 100.00 per second
+[2026-12-11 07:13:30,974] DESKTOP-5HIT58U/WARNING/root: CPU usage above 90%! This may constrain your throughput and 
+may even give inconsistent response time measurements! See https://docs.locust.io/en/stable/running-distributed.html 
+for how to distribute the load over multiple CPU cores or machines
+[2026-12-11 07:13:32,935] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 1500} (1500 total 
+users)
+[2026-12-11 07:14:01,041] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 1800 users at 100.00 spawn rate
+[2026-12-11 07:14:01,193] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 1800 users at a rate of 100.00 per second
+[2026-12-11 07:14:03,514] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 1800} (1800 total 
+users)
+[2026-12-11 07:14:31,139] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 2100 users at 100.00 spawn rate
+[2026-12-11 07:14:31,187] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 2100 users at a rate of 100.00 per second
+[2026-12-11 07:14:33,446] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 2100} (2100 total 
+users)
+[2026-12-11 07:15:00,460] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 2400 users at 100.00 spawn rate
+[2026-12-11 07:15:00,569] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 2400 users at a rate of 100.00 per second
+[2026-12-11 07:15:03,099] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 2400} (2400 total 
+users)
+[2026-12-11 07:15:32,392] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 2700 users at 100.00 spawn rate
+[2026-12-11 07:15:33,280] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 2700 users at a rate of 100.00 per second
+[2026-12-11 07:15:35,687] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 2700} (2700 total 
+users)
+[2026-12-11 07:16:00,779] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 3000 users at 100.00 spawn rate
+[2026-12-11 07:16:00,822] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 3000 users at a rate of 100.00 per second
+[2026-12-11 07:16:03,466] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 3000} (3000 total 
+users)
+[2026-12-11 07:16:31,473] DESKTOP-5HIT58U/INFO/locust.runners: Shape test stopping
+[2026-12-11 07:16:34,453] DESKTOP-5HIT58U/WARNING/locust.runners: CPU usage was too high at some point during the 
+test! See https://docs.locust.io/en/stable/running-distributed.html for how to distribute the load over multiple CPU 
+cores or machines
+[2026-12-11 07:16:34,454] DESKTOP-5HIT58U/INFO/locust.main: Shape test completed, shutting down
+[2026-12-11 07:16:34,578] DESKTOP-5HIT58U/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg    
+ Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|---
+----|-------|-------|--------|-----------
+GET      GET /                                                                          19585   139(0.71%) |   1831    
+   0   69485    800 |   64.44        0.46
+GET      GET /addition                                                                  19902   120(0.60%) |   1768    
+   1   68848    810 |   65.48        0.39
+GET      GET /greeting                                                                  13202    85(0.64%) |   1709    
+   1   69598    800 |   43.44        0.28
+GET      GET /secure                                                                     6455    39(0.60%) |   1694    
+   0   68991    710 |   21.24        0.13
+GET      GET /secure (mauvaise cl├®)                                                      6615    45(0.68%) |   1692   
+    1   68851    730 |   21.76        0.15
+GET      GET /soustraction                                                              13260    75(0.57%) |   1791    
+   1   68869    810 |   43.63        0.25
+POST     POST /divide                                                                    6595    36(0.55%) |   1870    
+   1   69489    800 |   21.70        0.12
+POST     POST /divide (b=0)                                                              6511    40(0.61%) |   1864    
+   1   69485    810 |   21.42        0.13
+POST     POST /multiply                                                                 13084    77(0.59%) |   1795    
+   1   68850    800 |   43.05        0.25
+PUT      PUT /update/[id]                                                                6625    42(0.63%) |   1760    
+   1   68858    780 |   21.80        0.14
+--------|----------------------------------------------------------------------------|-------|-------------|-------|---
+----|-------|-------|--------|-----------
+         Aggregated                                                                    111834   698(0.62%) |   1780    
+   0   69598    790 |  367.95        2.30
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    
+80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------
+|------|------|------|------|------|------|------|------
+GET      GET /                                                                                 800   1200   1500   
+1600   1900   2800  18000  41000  69000  69000  69000  19585
+GET      GET /addition                                                                         810   1200   1500   
+1600   1900   2600  18000  40000  68000  68848  68848  19902
+GET      GET /greeting                                                                         800   1200   1500   
+1600   1900   2700  14000  40000  69000  69598  69598  13202
+GET      GET /secure                                                                           710   1000   1300   
+1400   1800   2500  18000  42000  68000  68991  68991   6455
+GET      GET /secure (mauvaise cl├®)                                                            730   1000   1300   
+1400   1800   2500  16000  41000  68851  68851  68851   6615
+GET      GET /soustraction                                                                     810   1200   1500   
+1600   1900   2900  18000  39000  68000  68869  68869  13260
+POST     POST /divide                                                                          800   1200   1500   
+1600   2000   2800  22000  41000  69000  69000  69000   6595
+POST     POST /divide (b=0)                                                                    810   1200   1500   
+1600   1900   2800  18000  42000  69000  69000  69000   6511
+POST     POST /multiply                                                                        800   1200   1500   
+1600   1900   2800  17000  41000  68000  68850  68850  13084
+PUT      PUT /update/[id]                                                                      780   1200   1500   
+1600   1900   2800  16000  39000  68000  68858  68858   6625
+--------|--------------------------------------------------------------------------------|--------|------|------|------
+|------|------|------|------|------|------|------|------
+         Aggregated                                                                            790   1200   1500   
+1600   1900   2700  17000  40000  69000  69000  69598 111834
+
+Error report
+# occurrences      Error                                                                                               
+------------------|----------------------------------------------------------------------------------------------------
+-----------------------------------------
+45                 GET GET /secure (mauvaise cl├®): 401 attendu, 0 re├ºu                                               
+  
+114                GET GET /addition: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par un 
+logiciel de votre ordinateur h├┤te', None, 10053, None)
+39                 PUT PUT /update/[id]: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par 
+un logiciel de votre ordinateur h├┤te', None, 10053, None)
+67                 GET GET /soustraction: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e 
+par un logiciel de votre ordinateur h├┤te', None, 10053, None)
+72                 POST POST /multiply: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par 
+un logiciel de votre ordinateur h├┤te', None, 10053, None)
+29                 POST POST /divide: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par un 
+logiciel de votre ordinateur h├┤te', None, 10053, None)
+81                 GET GET /greeting: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par un 
+logiciel de votre ordinateur h├┤te', None, 10053, None)
+3                  GET GET /soustraction: RemoteDisconnected('Remote end closed connection without response')          
+5                  POST POST /multiply: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par 
+lÔÇÖh├┤te distant', None, 10054, None)
+128                GET GET /: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par un 
+logiciel de votre ordinateur h├┤te', None, 10053, None)
+39                 GET GET /secure: ConnectionAbortedError(10053, 'Une connexion ├®tablie a ├®t├® abandonn├®e par un 
+logiciel de votre ordinateur h├┤te', None, 10053, None)
+40                 POST POST /divide (b=0): 400 attendu, 0 re├ºu                                                       
+ 
+8                  GET GET /: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par lÔÇÖh├┤te 
+distant', None, 10054, None)
+7                  POST POST /divide: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par 
+lÔÇÖh├┤te distant', None, 10054, None)
+5                  GET GET /soustraction: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par 
+lÔÇÖh├┤te distant', None, 10054, None)
+3                  GET GET /addition: RemoteDisconnected('Remote end closed connection without response')              
+3                  PUT PUT /update/[id]: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par 
+lÔÇÖh├┤te distant', None, 10054, None)
+3                  GET GET /addition: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par 
+lÔÇÖh├┤te distant', None, 10054, None)
+2                  GET GET /greeting: ConnectionResetError(10054, 'Une connexion existante a d├╗ ├¬tre ferm├®e par 
+lÔÇÖh├┤te distant', None, 10054, None)
+2                  GET GET /greeting: RemoteDisconnected('Remote end closed connection without response')              
+3                  GET GET /: RemoteDisconnected('Remote end closed connection without response')                      
+------------------|----------------------------------------------------------------------------------------------------
+-----------------------------------------
+
+Seuils : p95 = 2700 ms (max 500), ├®checs = 0.62% (max 1%)
+R├®sultat : ├ëCHEC, seuil d├®pass├®
+code de sortie : 1

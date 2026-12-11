@@ -1,0 +1,40 @@
+[2026-12-11 06:55:29,476] vm/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-11 06:55:29,477] vm/INFO/locust.main: Run time limit set to 20 seconds
+[2026-12-11 06:55:29,477] vm/INFO/locust.runners: Ramping to 20 users at a rate of 10.00 per second
+[2026-12-11 06:55:30,480] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 20} (20 total users)
+[2026-12-11 06:55:49,478] vm/INFO/locust.main: --run-time limit reached, shutting down
+Seuils : p95 = 10 ms (max 2), échecs = 0.00% (max 1%)
+Résultat : ÉCHEC, seuil dépassé
+[2026-12-11 06:55:49,490] vm/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /                                                                             38     0(0.00%) |      3       2      10      3 |    1.91        0.00
+GET      GET /addition                                                                     36     0(0.00%) |      4       2      13      3 |    1.81        0.00
+GET      GET /greeting                                                                     20     0(0.00%) |      3       2      12      3 |    1.00        0.00
+GET      GET /secure                                                                       14     0(0.00%) |      2       1       5      3 |    0.70        0.00
+GET      GET /secure (mauvaise clé)                                                         6     0(0.00%) |      2       2       3      3 |    0.30        0.00
+GET      GET /soustraction                                                                 25     0(0.00%) |      4       2      11      3 |    1.25        0.00
+POST     POST /divide                                                                      19     0(0.00%) |      4       2      17      3 |    0.95        0.00
+POST     POST /divide (b=0)                                                                12     0(0.00%) |      4       2       9      4 |    0.60        0.00
+POST     POST /multiply                                                                    27     0(0.00%) |      3       2      12      3 |    1.35        0.00
+PUT      PUT /update/[id]                                                                  10     0(0.00%) |      3       2       9      3 |    0.50        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       207     0(0.00%) |      3       1      17      3 |   10.39        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /                                                                                   3      3      4      4     10     10     10     10     10     10     10     38
+GET      GET /addition                                                                           3      3      4      4     11     12     13     13     13     13     13     36
+GET      GET /greeting                                                                           3      4      4      4      4     12     12     12     12     12     12     20
+GET      GET /secure                                                                             3      3      3      3      4      5      5      5      5      5      5     14
+GET      GET /secure (mauvaise clé)                                                              3      3      3      3      3      3      3      3      3      3      3      6
+GET      GET /soustraction                                                                       3      4      4      5      9      9     11     11     11     11     11     25
+POST     POST /divide                                                                            3      3      4      4     10     17     17     17     17     17     17     19
+POST     POST /divide (b=0)                                                                      4      4      4      4      4      9      9      9      9      9      9     12
+POST     POST /multiply                                                                          3      3      3      3      4      4     12     12     12     12     12     27
+PUT      PUT /update/[id]                                                                        3      3      4      4      9      9      9      9      9      9      9     10
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              3      3      4      4      6     10     12     13     17     17     17    207
+
+code de sortie : 1

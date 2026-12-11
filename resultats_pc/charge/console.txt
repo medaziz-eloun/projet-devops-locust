@@ -1,0 +1,216 @@
+﻿python.exe : [2026-12-11 07:08:57,777] DESKTOP-5HIT58U/INFO/locust.main: Starting Locust 2.48.0
+Au caractère D:\D-IINFO\DevOps\Projet-Locust\run_pc.ps1:55 : 3
++   & $vpy -m locust -f "scenarios\$s.py" --headless -H http://127.0.0. ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2026-12-11 07:...g Locust 2.48.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[2026-12-11 07:08:57,779] DESKTOP-5HIT58U/INFO/locust.runners: Shape test starting.
+[2026-12-11 07:08:57,780] DESKTOP-5HIT58U/INFO/locust.runners: Shape worker starting
+[2026-12-11 07:08:57,780] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 1 users at 5.00 spawn rate
+[2026-12-11 07:08:57,780] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 1 users at a rate of 5.00 per second
+[2026-12-11 07:08:57,780] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 1} (1 total users)
+[2026-12-11 07:08:58,799] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 2 users at 5.00 spawn rate
+[2026-12-11 07:08:58,801] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 2 users at a rate of 5.00 per second
+[2026-12-11 07:08:58,802] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 2} (2 total users)
+[2026-12-11 07:08:59,803] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 4 users at 5.00 spawn rate
+[2026-12-11 07:08:59,804] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 4 users at a rate of 5.00 per second
+[2026-12-11 07:08:59,804] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 4} (4 total users)
+[2026-12-11 07:09:00,805] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 6 users at 5.00 spawn rate
+[2026-12-11 07:09:00,809] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 6 users at a rate of 5.00 per second
+[2026-12-11 07:09:00,809] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 6} (6 total users)
+[2026-12-11 07:09:01,806] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 7 users at 5.00 spawn rate
+[2026-12-11 07:09:01,807] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 7 users at a rate of 5.00 per second
+[2026-12-11 07:09:01,809] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 7} (7 total users)
+[2026-12-11 07:09:02,817] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 9 users at 5.00 spawn rate
+[2026-12-11 07:09:02,820] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 9 users at a rate of 5.00 per second
+[2026-12-11 07:09:02,821] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 9} (9 total users)
+[2026-12-11 07:09:03,817] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 11 users at 5.00 spawn rate
+[2026-12-11 07:09:03,818] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 11 users at a rate of 5.00 per second
+[2026-12-11 07:09:03,820] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 11} (11 total 
+users)
+[2026-12-11 07:09:04,817] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 12 users at 5.00 spawn rate
+[2026-12-11 07:09:04,817] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 12 users at a rate of 5.00 per second
+[2026-12-11 07:09:04,819] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 12} (12 total 
+users)
+[2026-12-11 07:09:05,817] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 14 users at 5.00 spawn rate
+[2026-12-11 07:09:05,820] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 14 users at a rate of 5.00 per second
+[2026-12-11 07:09:05,822] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 14} (14 total 
+users)
+[2026-12-11 07:09:06,817] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 16 users at 5.00 spawn rate
+[2026-12-11 07:09:06,817] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 16 users at a rate of 5.00 per second
+[2026-12-11 07:09:06,818] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 16} (16 total 
+users)
+[2026-12-11 07:09:07,818] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 17 users at 5.00 spawn rate
+[2026-12-11 07:09:07,821] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 17 users at a rate of 5.00 per second
+[2026-12-11 07:09:07,822] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 17} (17 total 
+users)
+[2026-12-11 07:09:08,823] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 19 users at 5.00 spawn rate
+[2026-12-11 07:09:08,826] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 19 users at a rate of 5.00 per second
+[2026-12-11 07:09:08,827] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 19} (19 total 
+users)
+[2026-12-11 07:09:09,841] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 21 users at 5.00 spawn rate
+[2026-12-11 07:09:09,841] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 21 users at a rate of 5.00 per second
+[2026-12-11 07:09:09,845] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 21} (21 total 
+users)
+[2026-12-11 07:09:10,844] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 22 users at 5.00 spawn rate
+[2026-12-11 07:09:10,845] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 22 users at a rate of 5.00 per second
+[2026-12-11 07:09:10,846] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 22} (22 total 
+users)
+[2026-12-11 07:09:11,844] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 24 users at 5.00 spawn rate
+[2026-12-11 07:09:11,845] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 24 users at a rate of 5.00 per second
+[2026-12-11 07:09:11,846] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 24} (24 total 
+users)
+[2026-12-11 07:09:12,844] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 26 users at 5.00 spawn rate
+[2026-12-11 07:09:12,845] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 26 users at a rate of 5.00 per second
+[2026-12-11 07:09:12,846] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 26} (26 total 
+users)
+[2026-12-11 07:09:13,847] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 27 users at 5.00 spawn rate
+[2026-12-11 07:09:13,848] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 27 users at a rate of 5.00 per second
+[2026-12-11 07:09:13,849] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 27} (27 total 
+users)
+[2026-12-11 07:09:14,850] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 29 users at 5.00 spawn rate
+[2026-12-11 07:09:14,850] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 29 users at a rate of 5.00 per second
+[2026-12-11 07:09:14,850] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 29} (29 total 
+users)
+[2026-12-11 07:09:15,867] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 31 users at 5.00 spawn rate
+[2026-12-11 07:09:15,868] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 31 users at a rate of 5.00 per second
+[2026-12-11 07:09:15,869] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 31} (31 total 
+users)
+[2026-12-11 07:09:16,878] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 32 users at 5.00 spawn rate
+[2026-12-11 07:09:16,879] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 32 users at a rate of 5.00 per second
+[2026-12-11 07:09:16,880] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 32} (32 total 
+users)
+[2026-12-11 07:09:17,878] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 34 users at 5.00 spawn rate
+[2026-12-11 07:09:17,878] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 34 users at a rate of 5.00 per second
+[2026-12-11 07:09:17,879] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 34} (34 total 
+users)
+[2026-12-11 07:09:18,877] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 36 users at 5.00 spawn rate
+[2026-12-11 07:09:18,878] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 36 users at a rate of 5.00 per second
+[2026-12-11 07:09:18,879] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 36} (36 total 
+users)
+[2026-12-11 07:09:19,877] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 37 users at 5.00 spawn rate
+[2026-12-11 07:09:19,878] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 37 users at a rate of 5.00 per second
+[2026-12-11 07:09:19,879] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 37} (37 total 
+users)
+[2026-12-11 07:09:20,877] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 39 users at 5.00 spawn rate
+[2026-12-11 07:09:20,878] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 39 users at a rate of 5.00 per second
+[2026-12-11 07:09:20,878] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 39} (39 total 
+users)
+[2026-12-11 07:09:21,878] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 41 users at 5.00 spawn rate
+[2026-12-11 07:09:21,878] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 41 users at a rate of 5.00 per second
+[2026-12-11 07:09:21,879] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 41} (41 total 
+users)
+[2026-12-11 07:09:22,884] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 42 users at 5.00 spawn rate
+[2026-12-11 07:09:22,885] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 42 users at a rate of 5.00 per second
+[2026-12-11 07:09:22,886] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 42} (42 total 
+users)
+[2026-12-11 07:09:23,887] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 44 users at 5.00 spawn rate
+[2026-12-11 07:09:23,888] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 44 users at a rate of 5.00 per second
+[2026-12-11 07:09:23,891] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 44} (44 total 
+users)
+[2026-12-11 07:09:24,891] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 46 users at 5.00 spawn rate
+[2026-12-11 07:09:24,891] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 46 users at a rate of 5.00 per second
+[2026-12-11 07:09:24,892] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 46} (46 total 
+users)
+[2026-12-11 07:09:25,890] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 47 users at 5.00 spawn rate
+[2026-12-11 07:09:25,891] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 47 users at a rate of 5.00 per second
+[2026-12-11 07:09:25,892] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 47} (47 total 
+users)
+[2026-12-11 07:09:26,906] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 49 users at 5.00 spawn rate
+[2026-12-11 07:09:26,911] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 49 users at a rate of 5.00 per second
+[2026-12-11 07:09:26,912] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 49} (49 total 
+users)
+[2026-12-11 07:09:27,911] DESKTOP-5HIT58U/INFO/locust.runners: Shape test updating to 50 users at 5.00 spawn rate
+[2026-12-11 07:09:27,912] DESKTOP-5HIT58U/INFO/locust.runners: Ramping to 50 users at a rate of 5.00 per second
+[2026-12-11 07:09:27,914] DESKTOP-5HIT58U/INFO/locust.runners: All users spawned: {"UtilisateurApi": 50} (50 total 
+users)
+[2026-12-11 07:11:28,309] DESKTOP-5HIT58U/INFO/locust.runners: Shape test stopping
+[2026-12-11 07:11:28,535] DESKTOP-5HIT58U/INFO/locust.main: Shape test completed, shutting down
+[2026-12-11 07:11:29,237] DESKTOP-5HIT58U/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg    
+ Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|---
+----|-------|-------|--------|-----------
+GET      GET /                                                                            584     0(0.00%) |      5    
+   1      21      5 |    3.88        0.00
+GET      GET /addition                                                                    623     0(0.00%) |      6    
+   1      30      6 |    4.14        0.00
+GET      GET /greeting                                                                    388     0(0.00%) |      6    
+   1      69      6 |    2.58        0.00
+GET      GET /secure                                                                      203     0(0.00%) |      4    
+   1      16      5 |    1.35        0.00
+GET      GET /secure (mauvaise cl├®)                                                       192     0(0.00%) |      5   
+    1      31      5 |    1.28        0.00
+GET      GET /soustraction                                                                410     0(0.00%) |      6    
+   1      51      6 |    2.72        0.00
+POST     POST /divide                                                                     165     0(0.00%) |      6    
+   1      28      6 |    1.10        0.00
+POST     POST /divide (b=0)                                                               188     0(0.00%) |      6    
+   1      18      6 |    1.25        0.00
+POST     POST /multiply                                                                   427     0(0.00%) |      6    
+   1      41      6 |    2.84        0.00
+PUT      PUT /update/[id]                                                                 201     0(0.00%) |      6    
+   1      34      6 |    1.34        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|---
+----|-------|-------|--------|-----------
+         Aggregated                                                                      3381     0(0.00%) |      6    
+   1      69      6 |   22.46        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    
+80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------
+|------|------|------|------|------|------|------|------
+GET      GET /                                                                                   5      6      7      
+7      9     10     12     15     21     21     21    584
+GET      GET /addition                                                                           6      7      7      
+8      9     11     14     18     30     30     30    623
+GET      GET /greeting                                                                           6      7      8      
+8     10     12     16     23     69     69     69    388
+GET      GET /secure                                                                             5      5      6      
+6      7      8     10     12     16     16     16    203
+GET      GET /secure (mauvaise cl├®)                                                              5      6      6      
+7      8      9     13     23     31     31     31    192
+GET      GET /soustraction                                                                       6      7      8      
+8      9     11     16     20     51     51     51    410
+POST     POST /divide                                                                            6      7      8      
+8     10     11     13     21     28     28     28    165
+POST     POST /divide (b=0)                                                                      6      7      7      
+8     10     13     15     18     18     18     18    188
+POST     POST /multiply                                                                          6      7      8      
+8      9     10     14     18     41     41     41    427
+PUT      PUT /update/[id]                                                                        6      7      8      
+8     10     11     15     17     34     34     34    201
+--------|--------------------------------------------------------------------------------|--------|------|------|------
+|------|------|------|------|------|------|------|------
+         Aggregated                                                                              6      7      7      
+8      9     11     14     18     41     69     69   3381
+
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 912, in gevent._gevent_cgreenlet.Greenlet.run
+  File "D:\D-IINFO\DevOps\Projet-Locust\.venv\Lib\site-packages\locust\stats.py", line 1176, in stats_writer
+    self._write_data_rows(now)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\D-IINFO\DevOps\Projet-Locust\.venv\Lib\site-packages\locust\stats.py", line 1190, in _write_data_rows
+    self.requests_csv_filehandle.seek(self.requests_csv_data_start)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-12-11T06:11:29Z <Greenlet at 0x24740536f20: <bound method StatsCSVFileWriter.stats_writer of 
+<locust.stats.StatsCSVFileWriter object at 0x00000247404B9940>>> failed with ValueError
+
+[2026-12-11 07:11:29,246] DESKTOP-5HIT58U/CRITICAL/locust.main: Unhandled exception in greenlet: <Greenlet at 
+0x24740536f20: <bound method StatsCSVFileWriter.stats_writer of <locust.stats.StatsCSVFileWriter object at 
+0x00000247404B9940>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 912, in gevent._gevent_cgreenlet.Greenlet.run
+  File "D:\D-IINFO\DevOps\Projet-Locust\.venv\Lib\site-packages\locust\stats.py", line 1176, in stats_writer
+    self._write_data_rows(now)
+    ^^^^^^^
+  File "D:\D-IINFO\DevOps\Projet-Locust\.venv\Lib\site-packages\locust\stats.py", line 1190, in _write_data_rows
+    self.requests_csv_filehandle.seek(self.requests_csv_data_start)
+    ^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+Seuils : p95 = 11 ms (max 500), ├®checs = 0.00% (max 1%)
+R├®sultat : OK, seuils respect├®s
+code de sortie : 0

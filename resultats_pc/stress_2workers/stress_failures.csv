@@ -1,0 +1,11 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+PUT,PUT /update/[id],"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",2287,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+GET,GET /greeting,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",4504,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+POST,POST /multiply,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",4502,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+GET,GET /secure,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",2229,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+POST,POST /divide (b=0),"CatchResponseError('400 attendu, 0 reçu')",2311,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+GET,GET /addition,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",6846,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+GET,GET /,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",6729,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+GET,GET /soustraction,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",4533,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z
+GET,GET /secure (mauvaise clé),"CatchResponseError('401 attendu, 0 reçu')",2221,2026-12-11T06:20:53Z,2026-12-11T06:23:53Z
+POST,POST /divide,"ConnectionRefusedError(10061, '[WinError 10061] Aucune connexion n’a pu être établie car l’ordinateur cible l’a expressément refusée.')",2283,2026-12-11T06:20:53Z,2026-12-11T06:23:54Z

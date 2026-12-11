@@ -1,0 +1,22 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,GET /addition,RemoteDisconnected('Remote end closed connection without response'),3,2026-12-11T06:14:24Z,2026-12-11T06:15:08Z
+PUT,PUT /update/[id],"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",3,2026-12-11T06:14:24Z,2026-12-11T06:16:08Z
+GET,GET /,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",128,2026-12-11T06:14:20Z,2026-12-11T06:16:32Z
+PUT,PUT /update/[id],"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",39,2026-12-11T06:13:54Z,2026-12-11T06:16:32Z
+GET,GET /secure,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",39,2026-12-11T06:14:20Z,2026-12-11T06:16:32Z
+POST,POST /divide,"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",7,2026-12-11T06:14:24Z,2026-12-11T06:15:08Z
+GET,GET /addition,"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",3,2026-12-11T06:14:24Z,2026-12-11T06:16:07Z
+POST,POST /divide (b=0),"CatchResponseError('400 attendu, 0 reçu')",40,2026-12-11T06:14:20Z,2026-12-11T06:16:32Z
+GET,GET /addition,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",114,2026-12-11T06:13:54Z,2026-12-11T06:16:32Z
+POST,POST /multiply,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",72,2026-12-11T06:13:55Z,2026-12-11T06:16:32Z
+GET,GET /soustraction,"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",5,2026-12-11T06:14:24Z,2026-12-11T06:15:08Z
+GET,GET /,"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",8,2026-12-11T06:14:23Z,2026-12-11T06:16:16Z
+POST,POST /divide,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",29,2026-12-11T06:13:55Z,2026-12-11T06:16:32Z
+POST,POST /multiply,"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",5,2026-12-11T06:13:56Z,2026-12-11T06:15:08Z
+GET,GET /secure (mauvaise clé),"CatchResponseError('401 attendu, 0 reçu')",45,2026-12-11T06:13:54Z,2026-12-11T06:16:32Z
+GET,GET /soustraction,RemoteDisconnected('Remote end closed connection without response'),3,2026-12-11T06:13:56Z,2026-12-11T06:16:03Z
+GET,GET /soustraction,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",67,2026-12-11T06:13:55Z,2026-12-11T06:16:32Z
+GET,GET /greeting,"ConnectionResetError(10054, 'Une connexion existante a dû être fermée par l’hôte distant', None, 10054, None)",2,2026-12-11T06:14:25Z,2026-12-11T06:15:08Z
+GET,GET /greeting,RemoteDisconnected('Remote end closed connection without response'),2,2026-12-11T06:14:26Z,2026-12-11T06:15:08Z
+GET,GET /greeting,"ConnectionAbortedError(10053, 'Une connexion établie a été abandonnée par un logiciel de votre ordinateur hôte', None, 10053, None)",81,2026-12-11T06:13:55Z,2026-12-11T06:16:32Z
+GET,GET /,RemoteDisconnected('Remote end closed connection without response'),3,2026-12-11T06:15:08Z,2026-12-11T06:15:37Z

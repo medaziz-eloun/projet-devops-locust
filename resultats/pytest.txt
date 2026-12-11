@@ -1,0 +1,18 @@
+collecting ... collected 14 items
+
+test_main.py::test_root PASSED                                           [  7%]
+test_main.py::test_addition PASSED                                       [ 14%]
+test_main.py::test_soustraction PASSED                                   [ 21%]
+test_main.py::test_soustraction_resultat_negatif PASSED                  [ 28%]
+test_main.py::test_soustraction_parametre_invalide PASSED                [ 35%]
+test_main.py::test_greeting PASSED                                       [ 42%]
+test_main.py::test_multiply PASSED                                       [ 50%]
+test_main.py::test_divide PASSED                                         [ 57%]
+test_main.py::test_divide_par_zero PASSED                                [ 64%]
+test_main.py::test_update_et_remove PASSED                               [ 71%]
+test_main.py::test_read_root PASSED                                      [ 78%]
+test_main.py::test_secure_avec_cle PASSED                                [ 85%]
+test_main.py::test_secure_mauvaise_cle PASSED                            [ 92%]
+test_main.py::test_secure_sans_cle PASSED                                [100%]
+
+============================== 14 passed in 0.31s ==============================

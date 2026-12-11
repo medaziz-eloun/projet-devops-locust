@@ -1,0 +1,7 @@
+﻿Machine : DESKTOP-5HIT58U
+Systeme : Microsoft Windows 11 Professionnel 10.0.26300
+Processeur : 13th Gen Intel(R) Core(TM) i7-13620H
+Coeurs : 10 | Processeurs logiques : 16
+Memoire : 15.7 Go
+Python 3.14.5
+locust 2.48.0 from D:\D-IINFO\DevOps\Projet-Locust\.venv\Lib\site-packages\locust (Python 3.14.5)

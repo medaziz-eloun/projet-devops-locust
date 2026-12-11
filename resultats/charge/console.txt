@@ -1,0 +1,133 @@
+[2026-12-11 06:30:26,128] vm/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-11 06:30:26,129] vm/INFO/locust.runners: Shape test starting.
+[2026-12-11 06:30:26,130] vm/INFO/locust.runners: Shape worker starting
+[2026-12-11 06:30:26,130] vm/INFO/locust.runners: Shape test updating to 1 users at 5.00 spawn rate
+[2026-12-11 06:30:26,130] vm/INFO/locust.runners: Ramping to 1 users at a rate of 5.00 per second
+[2026-12-11 06:30:26,131] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 1} (1 total users)
+[2026-12-11 06:30:27,132] vm/INFO/locust.runners: Shape test updating to 2 users at 5.00 spawn rate
+[2026-12-11 06:30:27,132] vm/INFO/locust.runners: Ramping to 2 users at a rate of 5.00 per second
+[2026-12-11 06:30:27,133] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 2} (2 total users)
+[2026-12-11 06:30:28,134] vm/INFO/locust.runners: Shape test updating to 4 users at 5.00 spawn rate
+[2026-12-11 06:30:28,134] vm/INFO/locust.runners: Ramping to 4 users at a rate of 5.00 per second
+[2026-12-11 06:30:28,134] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 4} (4 total users)
+[2026-12-11 06:30:29,135] vm/INFO/locust.runners: Shape test updating to 6 users at 5.00 spawn rate
+[2026-12-11 06:30:29,136] vm/INFO/locust.runners: Ramping to 6 users at a rate of 5.00 per second
+[2026-12-11 06:30:29,136] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 6} (6 total users)
+[2026-12-11 06:30:30,136] vm/INFO/locust.runners: Shape test updating to 7 users at 5.00 spawn rate
+[2026-12-11 06:30:30,137] vm/INFO/locust.runners: Ramping to 7 users at a rate of 5.00 per second
+[2026-12-11 06:30:30,137] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 7} (7 total users)
+[2026-12-11 06:30:31,138] vm/INFO/locust.runners: Shape test updating to 9 users at 5.00 spawn rate
+[2026-12-11 06:30:31,138] vm/INFO/locust.runners: Ramping to 9 users at a rate of 5.00 per second
+[2026-12-11 06:30:31,139] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 9} (9 total users)
+[2026-12-11 06:30:32,140] vm/INFO/locust.runners: Shape test updating to 11 users at 5.00 spawn rate
+[2026-12-11 06:30:32,140] vm/INFO/locust.runners: Ramping to 11 users at a rate of 5.00 per second
+[2026-12-11 06:30:32,140] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 11} (11 total users)
+[2026-12-11 06:30:33,142] vm/INFO/locust.runners: Shape test updating to 12 users at 5.00 spawn rate
+[2026-12-11 06:30:33,142] vm/INFO/locust.runners: Ramping to 12 users at a rate of 5.00 per second
+[2026-12-11 06:30:33,142] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 12} (12 total users)
+[2026-12-11 06:30:34,143] vm/INFO/locust.runners: Shape test updating to 14 users at 5.00 spawn rate
+[2026-12-11 06:30:34,143] vm/INFO/locust.runners: Ramping to 14 users at a rate of 5.00 per second
+[2026-12-11 06:30:34,144] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 14} (14 total users)
+[2026-12-11 06:30:35,144] vm/INFO/locust.runners: Shape test updating to 16 users at 5.00 spawn rate
+[2026-12-11 06:30:35,144] vm/INFO/locust.runners: Ramping to 16 users at a rate of 5.00 per second
+[2026-12-11 06:30:35,145] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 16} (16 total users)
+[2026-12-11 06:30:36,146] vm/INFO/locust.runners: Shape test updating to 17 users at 5.00 spawn rate
+[2026-12-11 06:30:36,146] vm/INFO/locust.runners: Ramping to 17 users at a rate of 5.00 per second
+[2026-12-11 06:30:36,146] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 17} (17 total users)
+[2026-12-11 06:30:37,147] vm/INFO/locust.runners: Shape test updating to 19 users at 5.00 spawn rate
+[2026-12-11 06:30:37,148] vm/INFO/locust.runners: Ramping to 19 users at a rate of 5.00 per second
+[2026-12-11 06:30:37,148] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 19} (19 total users)
+[2026-12-11 06:30:38,149] vm/INFO/locust.runners: Shape test updating to 21 users at 5.00 spawn rate
+[2026-12-11 06:30:38,149] vm/INFO/locust.runners: Ramping to 21 users at a rate of 5.00 per second
+[2026-12-11 06:30:38,150] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 21} (21 total users)
+[2026-12-11 06:30:39,151] vm/INFO/locust.runners: Shape test updating to 22 users at 5.00 spawn rate
+[2026-12-11 06:30:39,151] vm/INFO/locust.runners: Ramping to 22 users at a rate of 5.00 per second
+[2026-12-11 06:30:39,152] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 22} (22 total users)
+[2026-12-11 06:30:40,153] vm/INFO/locust.runners: Shape test updating to 24 users at 5.00 spawn rate
+[2026-12-11 06:30:40,154] vm/INFO/locust.runners: Ramping to 24 users at a rate of 5.00 per second
+[2026-12-11 06:30:40,154] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 24} (24 total users)
+[2026-12-11 06:30:41,155] vm/INFO/locust.runners: Shape test updating to 26 users at 5.00 spawn rate
+[2026-12-11 06:30:41,155] vm/INFO/locust.runners: Ramping to 26 users at a rate of 5.00 per second
+[2026-12-11 06:30:41,155] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 26} (26 total users)
+[2026-12-11 06:30:42,156] vm/INFO/locust.runners: Shape test updating to 27 users at 5.00 spawn rate
+[2026-12-11 06:30:42,156] vm/INFO/locust.runners: Ramping to 27 users at a rate of 5.00 per second
+[2026-12-11 06:30:42,156] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 27} (27 total users)
+[2026-12-11 06:30:43,157] vm/INFO/locust.runners: Shape test updating to 29 users at 5.00 spawn rate
+[2026-12-11 06:30:43,157] vm/INFO/locust.runners: Ramping to 29 users at a rate of 5.00 per second
+[2026-12-11 06:30:43,158] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 29} (29 total users)
+[2026-12-11 06:30:44,159] vm/INFO/locust.runners: Shape test updating to 31 users at 5.00 spawn rate
+[2026-12-11 06:30:44,159] vm/INFO/locust.runners: Ramping to 31 users at a rate of 5.00 per second
+[2026-12-11 06:30:44,160] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 31} (31 total users)
+[2026-12-11 06:30:45,161] vm/INFO/locust.runners: Shape test updating to 32 users at 5.00 spawn rate
+[2026-12-11 06:30:45,161] vm/INFO/locust.runners: Ramping to 32 users at a rate of 5.00 per second
+[2026-12-11 06:30:45,162] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 32} (32 total users)
+[2026-12-11 06:30:46,162] vm/INFO/locust.runners: Shape test updating to 34 users at 5.00 spawn rate
+[2026-12-11 06:30:46,163] vm/INFO/locust.runners: Ramping to 34 users at a rate of 5.00 per second
+[2026-12-11 06:30:46,163] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 34} (34 total users)
+[2026-12-11 06:30:47,164] vm/INFO/locust.runners: Shape test updating to 36 users at 5.00 spawn rate
+[2026-12-11 06:30:47,164] vm/INFO/locust.runners: Ramping to 36 users at a rate of 5.00 per second
+[2026-12-11 06:30:47,164] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 36} (36 total users)
+[2026-12-11 06:30:48,165] vm/INFO/locust.runners: Shape test updating to 37 users at 5.00 spawn rate
+[2026-12-11 06:30:48,165] vm/INFO/locust.runners: Ramping to 37 users at a rate of 5.00 per second
+[2026-12-11 06:30:48,165] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 37} (37 total users)
+[2026-12-11 06:30:49,166] vm/INFO/locust.runners: Shape test updating to 39 users at 5.00 spawn rate
+[2026-12-11 06:30:49,166] vm/INFO/locust.runners: Ramping to 39 users at a rate of 5.00 per second
+[2026-12-11 06:30:49,167] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 39} (39 total users)
+[2026-12-11 06:30:50,167] vm/INFO/locust.runners: Shape test updating to 41 users at 5.00 spawn rate
+[2026-12-11 06:30:50,167] vm/INFO/locust.runners: Ramping to 41 users at a rate of 5.00 per second
+[2026-12-11 06:30:50,169] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 41} (41 total users)
+[2026-12-11 06:30:51,169] vm/INFO/locust.runners: Shape test updating to 42 users at 5.00 spawn rate
+[2026-12-11 06:30:51,169] vm/INFO/locust.runners: Ramping to 42 users at a rate of 5.00 per second
+[2026-12-11 06:30:51,169] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 42} (42 total users)
+[2026-12-11 06:30:52,170] vm/INFO/locust.runners: Shape test updating to 44 users at 5.00 spawn rate
+[2026-12-11 06:30:52,170] vm/INFO/locust.runners: Ramping to 44 users at a rate of 5.00 per second
+[2026-12-11 06:30:52,172] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 44} (44 total users)
+[2026-12-11 06:30:53,172] vm/INFO/locust.runners: Shape test updating to 46 users at 5.00 spawn rate
+[2026-12-11 06:30:53,173] vm/INFO/locust.runners: Ramping to 46 users at a rate of 5.00 per second
+[2026-12-11 06:30:53,173] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 46} (46 total users)
+[2026-12-11 06:30:54,173] vm/INFO/locust.runners: Shape test updating to 47 users at 5.00 spawn rate
+[2026-12-11 06:30:54,173] vm/INFO/locust.runners: Ramping to 47 users at a rate of 5.00 per second
+[2026-12-11 06:30:54,174] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 47} (47 total users)
+[2026-12-11 06:30:55,175] vm/INFO/locust.runners: Shape test updating to 49 users at 5.00 spawn rate
+[2026-12-11 06:30:55,175] vm/INFO/locust.runners: Ramping to 49 users at a rate of 5.00 per second
+[2026-12-11 06:30:55,175] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 49} (49 total users)
+[2026-12-11 06:30:56,176] vm/INFO/locust.runners: Shape test updating to 50 users at 5.00 spawn rate
+[2026-12-11 06:30:56,177] vm/INFO/locust.runners: Ramping to 50 users at a rate of 5.00 per second
+[2026-12-11 06:30:56,178] vm/INFO/locust.runners: All users spawned: {"UtilisateurApi": 50} (50 total users)
+[2026-12-11 06:32:56,370] vm/INFO/locust.runners: Shape test stopping
+[2026-12-11 06:32:56,381] vm/INFO/locust.main: Shape test completed, shutting down
+Seuils : p95 = 4 ms (max 500), échecs = 0.00% (max 1%)
+Résultat : OK, seuils respectés
+[2026-12-11 06:32:56,418] vm/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      GET /                                                                            595     0(0.00%) |      2       1       6      3 |    3.96        0.00
+GET      GET /addition                                                                    582     0(0.00%) |      2       1       8      3 |    3.87        0.00
+GET      GET /greeting                                                                    410     0(0.00%) |      2       1      13      3 |    2.73        0.00
+GET      GET /secure                                                                      192     0(0.00%) |      2       1       6      2 |    1.28        0.00
+GET      GET /secure (mauvaise clé)                                                       202     0(0.00%) |      2       1       4      2 |    1.34        0.00
+GET      GET /soustraction                                                                391     0(0.00%) |      2       1       9      3 |    2.60        0.00
+POST     POST /divide                                                                     213     0(0.00%) |      2       1       5      3 |    1.42        0.00
+POST     POST /divide (b=0)                                                               216     0(0.00%) |      3       1       8      3 |    1.44        0.00
+POST     POST /multiply                                                                   432     0(0.00%) |      2       1       9      3 |    2.88        0.00
+PUT      PUT /update/[id]                                                                 190     0(0.00%) |      2       1       9      3 |    1.26        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      3423     0(0.00%) |      2       1      13      3 |   22.78        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      GET /                                                                                   3      3      3      3      3      4      4      5      6      6      6    595
+GET      GET /addition                                                                           3      3      3      3      3      4      5      5      8      8      8    582
+GET      GET /greeting                                                                           3      3      3      3      4      4      5      6     13     13     13    410
+GET      GET /secure                                                                             2      2      3      3      3      3      4      4      6      6      6    192
+GET      GET /secure (mauvaise clé)                                                              2      2      3      3      3      3      3      4      4      4      4    202
+GET      GET /soustraction                                                                       3      3      3      3      3      4      5      6      9      9      9    391
+POST     POST /divide                                                                            3      3      3      3      4      4      5      5      5      5      5    213
+POST     POST /divide (b=0)                                                                      3      3      3      3      4      4      5      6      8      8      8    216
+POST     POST /multiply                                                                          3      3      3      3      4      4      5      5      9      9      9    432
+PUT      PUT /update/[id]                                                                        3      3      3      3      4      4      6      9      9      9      9    190
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              3      3      3      3      3      4      5      5      9     13     13   3423
+
+code de sortie : 0
